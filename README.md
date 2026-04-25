@@ -1,1 +1,1 @@
-![Demo GIF](demo/demo.gif)
+![Demo GIF](cube/demo/demo.gif)
